@@ -1,0 +1,15 @@
+MentX-MedGround-9B
+Copyright 2026 MentX Team (https://mentx.com/)
+
+This model is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+This model is a derivative work post-trained from Qwen/Qwen3.5-9B
+(https://huggingface.co/Qwen/Qwen3.5-9B), originally released by the Qwen Team
+under the Apache License, Version 2.0.
+
+Important Notice:
+MentX-MedGround-9B is a research model and is not a medical device. Its outputs
+may be incomplete or inaccurate and must not substitute for professional medical
+advice, diagnosis, or treatment. High-risk, clinical, or commercial use requires
+review by qualified personnel, independent validation, and compliance with
+applicable privacy, safety, and healthcare regulations.
