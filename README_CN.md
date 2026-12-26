@@ -12,7 +12,8 @@
 <p align="center">
   🌐 <a href="https://mentx.com/">官网</a> &nbsp;|&nbsp;
   📝 <a href="https://mentx-medai.github.io/blog/mentx-medground-9b/">技术博客</a> &nbsp;|&nbsp;
-  🤗 <a href="https://huggingface.co/MentX-MedAI/MentX-MedGround-9B">模型权重</a> &nbsp;|&nbsp;
+  🤗 <a href="https://huggingface.co/MentX-MedAI/MentX-MedGround-9B">模型权重 (HF)</a> &nbsp;|&nbsp;
+  🤖 <a href="https://modelscope.cn/models/MentX-MedAI/MentX-MedGround-9B">魔搭 ModelScope</a> &nbsp;|&nbsp;
   📊 <a href="https://huggingface.co/datasets/MentX-MedAI/MentX-Grounding-Bench">评测数据集</a> &nbsp;|&nbsp;
   🧪 <a href="https://github.com/MentX-MedAI/MentX-MedEval">评测框架</a> &nbsp;|&nbsp;
   ⚖️ <a href="LICENSE">Apache-2.0</a> &nbsp;|&nbsp;
@@ -217,8 +218,8 @@ python examples/infer_transformers.py --image prior.png current.png --prompt-fil
 | 内容 | 平台 | 仓库 | 许可协议 |
 |---|---|---|---|
 | 模型主仓 | GitHub | [MentX-MedGround-9B](https://github.com/MentX-MedAI/MentX-MedGround-9B) | Apache-2.0 |
-| 模型权重 | Hugging Face | [MentX-MedGround-9B](https://huggingface.co/MentX-MedAI/MentX-MedGround-9B) | Apache-2.0 |
-| 评测数据集 | Hugging Face | [MentX-Grounding-Bench](https://huggingface.co/datasets/MentX-MedAI/MentX-Grounding-Bench) | CC BY-NC-SA 4.0 |
+| 模型权重 | Hugging Face / ModelScope | [HF](https://huggingface.co/MentX-MedAI/MentX-MedGround-9B) / [魔搭](https://modelscope.cn/models/MentX-MedAI/MentX-MedGround-9B) | Apache-2.0 |
+| 评测数据集 | Hugging Face / ModelScope | [HF](https://huggingface.co/datasets/MentX-MedAI/MentX-Grounding-Bench) / [魔搭](https://modelscope.cn/datasets/MentX-MedAI/MentX-Grounding-Bench) | CC BY-NC-SA 4.0 |
 | 评测框架 | GitHub | [MentX-MedEval](https://github.com/MentX-MedAI/MentX-MedEval) | Apache-2.0 |
 
 ```bash

@@ -13,6 +13,7 @@
   🌐 <a href="https://mentx.com/">Website</a> &nbsp;|&nbsp;
   📝 <a href="https://mentx-medai.github.io/blog/mentx-medground-9b/">Tech Blog</a> &nbsp;|&nbsp;
   🤗 <a href="https://huggingface.co/MentX-MedAI/MentX-MedGround-9B">Model (HF)</a> &nbsp;|&nbsp;
+  🤖 <a href="https://modelscope.cn/models/MentX-MedAI/MentX-MedGround-9B">ModelScope</a> &nbsp;|&nbsp;
   📊 <a href="https://huggingface.co/datasets/MentX-MedAI/MentX-Grounding-Bench">Benchmark (HF)</a> &nbsp;|&nbsp;
   🧪 <a href="https://github.com/MentX-MedAI/MentX-MedEval">Eval Toolkit</a> &nbsp;|&nbsp;
   ⚖️ <a href="LICENSE">Apache-2.0</a> &nbsp;|&nbsp;
@@ -217,8 +218,8 @@ Use `MentX-MedEval` to reproduce the three medical visual grounding benchmarks.
 | Resource | Platform | Repository | License |
 |---|---|---|---|
 | Model repository | GitHub | [MentX-MedGround-9B](https://github.com/MentX-MedAI/MentX-MedGround-9B) | Apache-2.0 |
-| Model weights | Hugging Face | [MentX-MedGround-9B](https://huggingface.co/MentX-MedAI/MentX-MedGround-9B) | Apache-2.0 |
-| Benchmark dataset | Hugging Face | [MentX-Grounding-Bench](https://huggingface.co/datasets/MentX-MedAI/MentX-Grounding-Bench) | CC BY-NC-SA 4.0 |
+| Model weights | Hugging Face / ModelScope | [HF](https://huggingface.co/MentX-MedAI/MentX-MedGround-9B) / [ModelScope](https://modelscope.cn/models/MentX-MedAI/MentX-MedGround-9B) | Apache-2.0 |
+| Benchmark dataset | Hugging Face / ModelScope | [HF](https://huggingface.co/datasets/MentX-MedAI/MentX-Grounding-Bench) / [ModelScope](https://modelscope.cn/datasets/MentX-MedAI/MentX-Grounding-Bench) | CC BY-NC-SA 4.0 |
 | Evaluation toolkit | GitHub | [MentX-MedEval](https://github.com/MentX-MedAI/MentX-MedEval) | Apache-2.0 |
 
 ```bash
