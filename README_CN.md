@@ -218,8 +218,8 @@ python examples/infer_transformers.py --image prior.png current.png --prompt-fil
 
 - **在线体验 Demo（Hugging Face Spaces / ZeroGPU）**：[hugging-apps/mentx-medground-9b](https://huggingface.co/spaces/hugging-apps/mentx-medground-9b)
 - **GGUF 量化版本**（适用于 `llama.cpp` / LM Studio 本地推理）：
-  - **bartowski**（imatrix 校准量化）：[bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
-  - **mradermacher**（静态量化）：[mradermacher/MentX-MedGround-9B-GGUF](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
+  - **bartowski**（imatrix 校准量化）：[Hugging Face](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF) | [ModelScope](https://modelscope.cn/models/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
+  - **mradermacher**（静态量化）：[Hugging Face](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
 
 > **说明：** 在线 Demo 与 GGUF 量化版本均由社区贡献，MentX 未对量化版进行官方基准评测；文档中所有评测指标均基于官方 BF16 原版权重测得。对于细粒度病灶定位任务，通常建议优先选用较高精度档位（如 `Q8_0` 或 `Q6_K` 搭配 `mmproj-bf16` / `mmproj-f16`），以减少低比特量化带来的坐标精度损失。
 

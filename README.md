@@ -218,8 +218,8 @@ Thanks to the Hugging Face open-source team and community contributors for build
 
 - **Online Demo (Hugging Face Spaces / ZeroGPU)**: [hugging-apps/mentx-medground-9b](https://huggingface.co/spaces/hugging-apps/mentx-medground-9b)
 - **GGUF Quantizations** (for local inference via `llama.cpp` / LM Studio):
-  - **bartowski** (imatrix-calibrated): [bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
-  - **mradermacher** (static quants): [mradermacher/MentX-MedGround-9B-GGUF](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
+  - **bartowski** (imatrix-calibrated): [Hugging Face](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF) | [ModelScope](https://modelscope.cn/models/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
+  - **mradermacher** (static quants): [Hugging Face](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
 
 > **Note:** The Spaces demo and GGUF quantizations are community-contributed and have not been officially benchmarked by MentX. All reported scores are evaluated on the official BF16 weights. For fine-grained lesion localization, higher-precision quantizations (e.g., `Q8_0` or `Q6_K` paired with `mmproj-bf16` / `mmproj-f16`) are generally preferable over aggressive low-bit quantizations.
 
