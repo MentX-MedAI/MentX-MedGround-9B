@@ -211,6 +211,15 @@ Add `--no-thinking` for Non-Thinking mode (higher negative specificity). Prompt 
 
 ---
 
+### Community Quantizations (GGUF)
+
+Thanks to the open-source community for providing GGUF quantizations for local inference (e.g., `llama.cpp` / LM Studio):
+
+- **bartowski** (imatrix-calibrated): [bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
+- **mradermacher** (static quants): [mradermacher/MentX-MedGround-9B-GGUF](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
+
+> **Note:** Community quantizations are maintained by third parties and have not been officially benchmarked by MentX. All reported scores are evaluated on the official BF16 weights. For fine-grained lesion localization, higher-precision quantizations (e.g., `Q8_0` or `Q6_K` paired with `mmproj-bf16` / `mmproj-f16`) are generally preferable over aggressive low-bit quantizations.
+
 ## 5. Evaluation & Reproducibility
 
 Use `MentX-MedEval` to reproduce the three medical visual grounding benchmarks.

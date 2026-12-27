@@ -211,6 +211,15 @@ python examples/infer_transformers.py --image prior.png current.png --prompt-fil
 
 ---
 
+### 社区量化版本（GGUF）
+
+感谢开源社区为本地轻量化推理（如 `llama.cpp` / LM Studio）提供 GGUF 量化版本：
+
+- **bartowski**（imatrix 校准量化）：[bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
+- **mradermacher**（静态量化）：[mradermacher/MentX-MedGround-9B-GGUF](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
+
+> **说明：** 社区量化版本由第三方维护，MentX 未对其进行官方基准评测；文档中所有评测指标均基于官方 BF16 原版权重测得。对于细粒度病灶定位任务，通常建议优先选用较高精度档位（如 `Q8_0` 或 `Q6_K` 搭配 `mmproj-bf16` / `mmproj-f16`），以减少低比特量化带来的坐标精度损失。
+
 ## 五、评测复现（`MentX-MedEval`）
 
 使用 `MentX-MedEval` 可复现三套医学影像定位评测。
