@@ -16,6 +16,7 @@
   🤖 <a href="https://modelscope.cn/models/MentX-MedAI/MentX-MedGround-9B">ModelScope</a> &nbsp;|&nbsp;
   📊 <a href="https://huggingface.co/datasets/MentX-MedAI/MentX-Grounding-Bench">Benchmark (HF)</a> &nbsp;|&nbsp;
   🧪 <a href="https://github.com/MentX-MedAI/MentX-MedEval">Eval Toolkit</a> &nbsp;|&nbsp;
+  🚀 <a href="https://huggingface.co/spaces/hugging-apps/mentx-medground-9b">Online Demo</a> &nbsp;|&nbsp;
   ⚖️ <a href="LICENSE">Apache-2.0</a> &nbsp;|&nbsp;
   🌍 <b>English</b> / <a href="README_CN.md">简体中文</a>
 </p>
@@ -211,14 +212,16 @@ Add `--no-thinking` for Non-Thinking mode (higher negative specificity). Prompt 
 
 ---
 
-### Community Quantizations (GGUF)
+### Community Demo & Quantizations
 
-Thanks to the open-source community for providing GGUF quantizations for local inference (e.g., `llama.cpp` / LM Studio):
+Thanks to the Hugging Face open-source team and community contributors for building an online interactive demo and providing GGUF quantizations for local inference:
 
-- **bartowski** (imatrix-calibrated): [bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
-- **mradermacher** (static quants): [mradermacher/MentX-MedGround-9B-GGUF](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
+- **Online Demo (Hugging Face Spaces / ZeroGPU)**: [hugging-apps/mentx-medground-9b](https://huggingface.co/spaces/hugging-apps/mentx-medground-9b)
+- **GGUF Quantizations** (for local inference via `llama.cpp` / LM Studio):
+  - **bartowski** (imatrix-calibrated): [bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
+  - **mradermacher** (static quants): [mradermacher/MentX-MedGround-9B-GGUF](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
 
-> **Note:** Community quantizations are maintained by third parties and have not been officially benchmarked by MentX. All reported scores are evaluated on the official BF16 weights. For fine-grained lesion localization, higher-precision quantizations (e.g., `Q8_0` or `Q6_K` paired with `mmproj-bf16` / `mmproj-f16`) are generally preferable over aggressive low-bit quantizations.
+> **Note:** The Spaces demo and GGUF quantizations are community-contributed and have not been officially benchmarked by MentX. All reported scores are evaluated on the official BF16 weights. For fine-grained lesion localization, higher-precision quantizations (e.g., `Q8_0` or `Q6_K` paired with `mmproj-bf16` / `mmproj-f16`) are generally preferable over aggressive low-bit quantizations.
 
 ## 5. Evaluation & Reproducibility
 

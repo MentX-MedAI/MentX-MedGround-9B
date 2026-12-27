@@ -16,6 +16,7 @@
   🤖 <a href="https://modelscope.cn/models/MentX-MedAI/MentX-MedGround-9B">魔搭 ModelScope</a> &nbsp;|&nbsp;
   📊 <a href="https://huggingface.co/datasets/MentX-MedAI/MentX-Grounding-Bench">评测数据集</a> &nbsp;|&nbsp;
   🧪 <a href="https://github.com/MentX-MedAI/MentX-MedEval">评测框架</a> &nbsp;|&nbsp;
+  🚀 <a href="https://huggingface.co/spaces/hugging-apps/mentx-medground-9b">在线体验 Demo</a> &nbsp;|&nbsp;
   ⚖️ <a href="LICENSE">Apache-2.0</a> &nbsp;|&nbsp;
   🌍 <a href="README.md">English</a> / <b>简体中文</b>
 </p>
@@ -211,14 +212,16 @@ python examples/infer_transformers.py --image prior.png current.png --prompt-fil
 
 ---
 
-### 社区量化版本（GGUF）
+### 社区在线体验与量化版本
 
-感谢开源社区为本地轻量化推理（如 `llama.cpp` / LM Studio）提供 GGUF 量化版本：
+感谢 Hugging Face 开源团队与开源社区贡献者为本模型搭建在线交互体验 Demo，并提供适用于本地轻量化推理的 GGUF 量化版本：
 
-- **bartowski**（imatrix 校准量化）：[bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
-- **mradermacher**（静态量化）：[mradermacher/MentX-MedGround-9B-GGUF](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
+- **在线体验 Demo（Hugging Face Spaces / ZeroGPU）**：[hugging-apps/mentx-medground-9b](https://huggingface.co/spaces/hugging-apps/mentx-medground-9b)
+- **GGUF 量化版本**（适用于 `llama.cpp` / LM Studio 本地推理）：
+  - **bartowski**（imatrix 校准量化）：[bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF](https://huggingface.co/bartowski/MentX-MedAI_MentX-MedGround-9B-GGUF)
+  - **mradermacher**（静态量化）：[mradermacher/MentX-MedGround-9B-GGUF](https://huggingface.co/mradermacher/MentX-MedGround-9B-GGUF)
 
-> **说明：** 社区量化版本由第三方维护，MentX 未对其进行官方基准评测；文档中所有评测指标均基于官方 BF16 原版权重测得。对于细粒度病灶定位任务，通常建议优先选用较高精度档位（如 `Q8_0` 或 `Q6_K` 搭配 `mmproj-bf16` / `mmproj-f16`），以减少低比特量化带来的坐标精度损失。
+> **说明：** 在线 Demo 与 GGUF 量化版本均由社区贡献，MentX 未对量化版进行官方基准评测；文档中所有评测指标均基于官方 BF16 原版权重测得。对于细粒度病灶定位任务，通常建议优先选用较高精度档位（如 `Q8_0` 或 `Q6_K` 搭配 `mmproj-bf16` / `mmproj-f16`），以减少低比特量化带来的坐标精度损失。
 
 ## 五、评测复现（`MentX-MedEval`）
 
